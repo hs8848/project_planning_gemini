@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+/.venv/
+backend/.venv/
+.pids/
+
+# Build output
+frontend/dist/
+frontend/coverage/
+
+# Testing and Sample Data
+/test-results/
+/inputs/sample_inputs/*.csv
+/data/
+
+# Logs
+*.log
+
+# pytest cache directory
+__pycache__/
+.coverage
+.pytest_cache/
