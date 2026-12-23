@@ -85,3 +85,18 @@ Produce a Project Planning Application giving the user the ability to drag and d
 - Show the Tasks as cards with the remaining (unallocated) BA, Dev, QA estimates
 - Make the application look and feel stunning - with a light and dark mode options. Default should be light mode
 - The Plan section and Tasks section should have a scroll feature. That is, user should be able to drag any Feature from Tasks and scroll up to the starting sprint or scroll down to the bottom-most sprint to add the task.
+
+## Phase 2
+- Add an authorization module, save user profile on server and retrieve user-specific details
+- Export plan to Excel or a CSV output
+
+## Phase 3
+- Configurable skill set, not limited to BA, Dev, QA. 
+- Configurable Sprints
+
+## Phase 4
+- Use Docker container and deploy/host on a cloud platform. Make it a real app
+- Add robust security features. 
+
+## Phase 5
+- Integration of Feature IDs with JIRA or ADO - Link the Task card to the actual ticket in JIRA or ADO
